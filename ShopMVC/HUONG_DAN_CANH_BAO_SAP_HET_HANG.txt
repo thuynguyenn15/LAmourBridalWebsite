@@ -1,0 +1,11 @@
+L'AMOUR BRIDAL - LOW STOCK ALERT
+
+1. Back up the current ShopMVC folder and shop_mvc database.
+2. Replace the existing ShopMVC PHP and CSS files with those in this ZIP.
+3. No database import is required: products.stock already exists.
+4. Admin > Add Product / Edit Product: enter Quantity in Stock.
+5. Quantity 1-9: LOW STOCK badge on customer cards and details, and admin alert.
+6. Quantity 0: SOLD OUT (buying disabled).
+7. Checkout automatically subtracts purchased quantity from stock inside a transaction.
+8. Optional: run database/LOW_STOCK_CHECK.sql in phpMyAdmin to list low stock products.
+9. Press Ctrl+F5 after updating the site to refresh styles.

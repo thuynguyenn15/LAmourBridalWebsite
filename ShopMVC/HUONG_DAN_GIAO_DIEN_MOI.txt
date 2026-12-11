@@ -1,0 +1,6 @@
+L'AMOUR BRIDAL - GIAO DIEN DEN / DO RUOU VANG
+1. Giai nen ZIP. Sao chep NOI DUNG thu muc ShopMVC vao C:/xampp/htdocs/ShopMVC/ va cho phep ghi de.
+2. Giu nguyen database shop_mvc dang dung; KHONG can import lai SQL neu da chay ban NEW truoc do.
+3. Mo bang cach TU GO http://localhost/ShopMVC/public/index.php
+4. Nhan Ctrl+F5 de lam moi CSS.
+5. Ngay nhap hang va nhan NEW van duoc giu nguyen.

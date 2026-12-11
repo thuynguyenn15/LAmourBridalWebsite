@@ -1,0 +1,13 @@
+L’AMOUR BRIDAL — PHIÊN BẢN TIẾNG VIỆT + TOP 10 BÁN CHẠY
+
+1. Sao lưu thư mục C:\xampp\htdocs\ShopMVC và cơ sở dữ liệu shop_mvc.
+2. Giải nén và chép thư mục ShopMVC vào C:\xampp\htdocs\ (ghi đè mã nguồn cũ).
+3. Giữ lại ảnh đã tải lên trong public/uploads/products.
+4. Không cần import lại SQL vì sử dụng các bảng orders, order_items, products hiện có.
+5. Đăng nhập quản trị > Quản lý đơn hàng > chọn Ngày bắt đầu, Ngày kết thúc > Xem báo cáo bán hàng.
+6. Bảng Top 10 hiển thị mã, tên, tổng số lượng bán, tổng tiền bán và xếp hạng giảm dần theo số lượng.
+7. Chỉ tính đơn trạng thái Hoàn thành để không nhầm đơn mới/hủy với đơn đã bán.
+8. Nếu muốn xem câu lệnh SQL riêng, dùng database/BAO_CAO_TOP_10.sql (chỉ SELECT).
+9. Nhấn Ctrl+F5 để xóa cache CSS.
+
+Lưu ý: tên sản phẩm/danh mục lưu trong MySQL không tự dịch, tránh thay đổi dữ liệu của bạn.

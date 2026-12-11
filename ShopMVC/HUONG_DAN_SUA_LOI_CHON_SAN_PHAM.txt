@@ -1,0 +1,7 @@
+SỬA LỖI CHỌN SẢN PHẨM THANH TOÁN
+
+Nguyên nhân: JavaScript chọn sản phẩm bị lỗi, không cập nhật hidden input selected[], tổng tiền và nút thanh toán.
+
+Cài đặt: Sao lưu website; chép ShopMVC/app/Views/layout.php vào C:\xampp\htdocs\ShopMVC\app\Views\layout.php; nhấn Ctrl+F5. Không cần sửa SQL.
+
+Kiểm tra: tích chọn Bella (số lượng 3, đơn giá 4.500.000đ) -> tổng tiền đã chọn 13.500.000đ, nút thanh toán (1). Chọn thêm các sản phẩm khác -> tổng tiền cộng dồn. Số trong ngoặc đếm số dòng sản phẩm được chọn, không phải tổng số lượng.

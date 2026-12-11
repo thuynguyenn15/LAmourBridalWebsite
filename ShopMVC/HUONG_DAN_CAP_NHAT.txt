@@ -1,0 +1,11 @@
+L’AMOUR BRIDAL - BẢN SỬA NGÀY NHẬP + GIAO DIỆN
+
+1. Sao lưu thư mục C:\xampp\htdocs\ShopMVC và database shop_mvc trước khi cập nhật.
+2. Sao chép NỘI DUNG thư mục ShopMVC trong ZIP vào C:\xampp\htdocs\ShopMVC (ghi đè file cũ).
+3. Nếu database products CHƯA có cột import_date, chạy database/upgrade_import_date.sql trong phpMyAdmin (CHỈ MỘT LẦN). Nếu đã có thì KHÔNG chạy lại.
+4. Mở http://localhost/ShopMVC/public/index.php?page=product_edit&id=18
+5. Kiểm tra ô Ngày nhập hàng, chọn ngày rồi Lưu sản phẩm. Kiểm tra trang Sản phẩm và Chi tiết.
+6. Ctrl+Shift+R để làm mới CSS. Kiểm tra trình duyệt đang dùng đúng thư mục ShopMVC trong htdocs.
+7. Nếu báo Unknown column import_date: chưa cập nhật SQL. Nếu báo Duplicate column: cột đã có, không chạy lại lệnh.
+
+Nhãn NEW: ngày nhập từ 01/10/2026 đến hôm nay. Sản phẩm cũ chưa có ngày nhập không gắn NEW.

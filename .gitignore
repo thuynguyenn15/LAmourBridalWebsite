@@ -1,0 +1,9 @@
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+
+# Temporary files
+*.user
+*.suo
+*.cache

@@ -1,0 +1,12 @@
+LAMOUR BRIDAL - SETUP
+
+1. BACK UP any existing database first (phpMyAdmin > Export).
+2. If shop_mvc already has tables/data, import ONLY database/LAMOUR_UPGRADE_EXISTING.sql.
+3. If starting from a completely empty database, import ONLY database/LAMOUR_FRESH_INSTALL.sql.
+4. Do not import both SQL files. Do not reimport old shop.sql over your active data.
+5. Copy ShopMVC to C:/xampp/htdocs/ShopMVC and start Apache + MySQL.
+6. Open http://localhost/ShopMVC/public/index.php
+7. Admin first-time setup: ?page=setup.
+8. Orders > Sales Report: choose start/end dates. Revenue excludes cancelled orders; it includes all other statuses (not only paid/completed).
+9. Product photos from previous installs are NOT in this ZIP; preserve your existing public/uploads/products directory.
+10. Product sample images are blank until you upload your own photos.

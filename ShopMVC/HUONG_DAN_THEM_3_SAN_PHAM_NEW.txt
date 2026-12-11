@@ -1,0 +1,12 @@
+L'AMOUR BRIDAL - THÊM 3 SẢN PHẨM NEW
+
+1. Sao lưu database shop_mvc bằng phpMyAdmin > Export.
+2. Sao chép nội dung thư mục ShopMVC của bản ZIP vào C:\xampp\htdocs\ShopMVC.
+3. Mở http://localhost/phpmyadmin, chọn database shop_mvc.
+4. Vào Import, chọn database/add_3_new_products.sql rồi Go.
+5. Mở http://localhost/ShopMVC/public/index.php?page=products
+6. Kiểm tra 3 sản phẩm Celeste NEW, Rosalie NEW, Seraphina NEW, nhãn NEW và trang chi tiết.
+
+LƯU Ý: SQL không xóa dữ liệu cũ. Có thể chạy lại mà không thêm trùng theo tên.
+Cột import_date phải có sẵn; nếu chưa có, chạy file upgrade_import_date.sql của phiên bản trước MỘT LẦN.
+Ảnh sản phẩm là URL minh họa bên ngoài, cần kiểm tra hiển thị trên máy có Internet; có thể đổi URL trong quản trị.

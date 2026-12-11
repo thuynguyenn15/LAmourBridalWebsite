@@ -1,0 +1,8 @@
+LAMOUR BRIDAL - TAI ANH TU MAY
+1. Giai nen thu muc ShopMVC vao C:\xampp\htdocs\ShopMVC (sao luu thu muc cu truoc).
+2. Khong can import lai SQL. Giu nguyen database shop_mvc.
+3. Mo http://localhost/ShopMVC/public/index.php?page=login va dang nhap quan tri.
+4. Vao Quan ly san pham -> Them/Sua -> Chon anh tu may -> Luu san pham.
+5. Anh duoc luu trong public/uploads/products. Ho tro JPG PNG WEBP toi da 5MB.
+6. Neu anh khong tai duoc, kiem tra php.ini upload_max_filesize va post_max_size, khoi dong lai Apache.
+7. Neu duong dan cu la google.com/imgres, hay xoa no hoac tai anh moi len.

@@ -1,0 +1,11 @@
+L’AMOUR BRIDAL - PRODUCT PHOTO AND DESCRIPTION UPDATE
+
+1. Back up shop_mvc in phpMyAdmin > Export.
+2. Import database/LAMOUR_PRODUCT_CONTENT_UPGRADE.sql into shop_mvc.
+3. Copy the entire ShopMVC folder into C:/xampp/htdocs/ShopMVC (back up your previous files first).
+4. Open http://localhost/ShopMVC/public/index.php?page=login
+5. Sign in as admin, open Manage Products > Edit.
+6. Upload Image: choose a real JPG/PNG/WEBP image from your computer (up to 5 MB), enter description and Date Added, then Save Product.
+7. Check Products and View Details; a small NEW badge appears for products dated 2026-10-01 onward (up to today).
+
+IMPORTANT: The SQL cannot automatically find authentic photos on your PC. Missing images show a neutral placeholder until you upload photos. Existing orders and product prices are preserved.

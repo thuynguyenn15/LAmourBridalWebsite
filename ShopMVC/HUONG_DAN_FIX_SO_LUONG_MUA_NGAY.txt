@@ -1,0 +1,4 @@
+DA SUA LOI MUA NGAY CHI HIEN SO LUONG 1
+Nguyen nhan: JavaScript goi sai querySelectorAll, khong dong bo so luong.
+Cap nhat: Sao luu website, chep app/Views/layout.php vao C:/xampp/htdocs/ShopMVC/app/Views/layout.php, Ctrl+F5. Khong can sua SQL.
+Thu: chon so luong 4, bam Mua ngay, thanh toan phai hien 4.
